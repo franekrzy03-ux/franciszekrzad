@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Franciszek Rząd | Project Manager specializing in R&amp;D, product development and manufacturing." name="description"/>
+<title>Franciszek Rząd | Project Manager | R&amp;D | Product Development &amp; Manufacturing</title>
+<style>
+    :root{--ink:#17263a;--muted:#52647a;--blue:#245ba1;--blue2:#3b82f6;--line:#dce4ee;--bg:#f4f7fb;--white:#fff;--soft:#eef4fb}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.75}
+    a{color:inherit}
+    a:focus-visible{outline:3px solid var(--blue);outline-offset:5px}
+    .wrap{width:min(1120px,calc(100% - 64px));margin:auto}
+    .top{background:var(--white);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+    .brand{font-weight:750;letter-spacing:-.03em;text-decoration:none;font-size:1.15rem}
+    .nav-links{display:flex;gap:18px;flex-wrap:wrap}
+    .nav-links a{text-decoration:none;font-size:.9rem;font-weight:650;color:var(--blue)}
+    .hero{padding:76px 0 42px}
+    .layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:64px;align-items:start}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:var(--blue);font-size:.77rem;font-weight:750;letter-spacing:.15em;text-transform:uppercase;margin:0 0 12px}
+    .eyebrow:before{content:"";width:30px;height:2px;background:var(--blue)}
+    h1{font-size:clamp(2.7rem,5.6vw,4.6rem);line-height:1.07;letter-spacing:-.065em;margin:0 0 16px}
+    .role{font-size:clamp(.95rem,1.6vw,1.16rem);font-weight:650;color:var(--blue);margin:0 0 28px;line-height:1.5}
+    .bio-block{margin:0 0 22px;padding:18px 20px;background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px #17263a08}
+    .bio-block h3{margin:0 0 10px;font-size:1rem;letter-spacing:.01em;color:var(--blue)}
+    .bio-block p{color:var(--muted);font-size:1rem;margin:0}
+    .bio strong{color:var(--ink)}
+    .next-note{margin-top:18px;padding:16px 18px;border-left:4px solid var(--blue);background:var(--soft);border-radius:8px;color:var(--muted);font-size:.96rem}
+    .photo-card{margin:0;background:var(--white);padding:12px;border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 40px #17263a0d;position:sticky;top:24px}
+    .photo-card img{display:block;width:100%;height:auto;max-height:430px;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:10px;background:#e2e8f0}
+    .photo-card figcaption{padding:14px 12px 8px;line-height:1.5}
+    .photo-card figcaption strong{display:block;font-size:1.05rem}
+    .photo-card figcaption span{color:var(--muted);font-size:.88rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
+    .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid var(--blue);border-radius:7px;padding:10px 19px;font-size:.9rem;font-weight:700;color:var(--blue)}
+    .btn.primary{background:var(--blue);color:white}
+    .btn:hover{box-shadow:0 4px 12px #245ba126}
+    .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:42px;border:1px solid var(--line);border-radius:12px;background:var(--white);overflow:hidden}
+    .fact{padding:20px 24px;border-right:1px solid var(--line);line-height:1.4}
+    .fact:last-child{border:0}
+    .fact strong{display:block;font-size:2rem;color:var(--blue);letter-spacing:-.05em;line-height:1.2}
+    .fact span{font-size:.84rem;color:var(--muted);display:block;margin-top:6px}
+    .experience-model{margin-top:42px}
+    .model-board{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:24px 24px 18px;box-shadow:0 16px 36px #17263a0a}
+    .model-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;position:relative}
+    .model-grid:before{content:"";position:absolute;left:22px;right:22px;top:18px;height:3px;background:linear-gradient(90deg,#c8d9ed,var(--blue));border-radius:999px;z-index:0}
+    .model-step{position:relative;z-index:1;padding-top:34px}
+    .model-step:before{content:"";position:absolute;top:9px;left:0;width:18px;height:18px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 6px var(--white), 0 0 0 8px #d9e6f5}
+    .model-step .model-year{display:block;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+    .model-step h3{margin:0 0 8px;font-size:1rem;line-height:1.35}
+    .model-step p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.65}
+    .timeline-section{padding:16px 0 64px}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:20px}
+    .section-head h2{margin:0;font-size:clamp(1.8rem,3vw,2.5rem);letter-spacing:-.04em}
+    .section-head p{margin:0;color:var(--muted);max-width:650px}
+    .timeline-card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:28px 24px;box-shadow:0 16px 36px #17263a0a;overflow-x:auto}
+    .timeline{position:relative;display:grid;grid-template-columns:repeat(4,minmax(190px,1fr));gap:22px;align-items:start;min-width:820px;padding-top:10px}
+    .timeline:before{content:"";position:absolute;left:24px;right:24px;top:33px;height:4px;background:linear-gradient(90deg,var(--blue),#7aa7df);border-radius:999px;z-index:0}
+    .step{position:relative;z-index:1}
+    .dot{width:18px;height:18px;border-radius:50%;background:var(--blue);border:4px solid var(--white);box-shadow:0 0 0 3px #cfe0f4;margin-bottom:16px}
+    .step time{display:block;font-size:.82rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+    .step h3{margin:0 0 6px;font-size:1.02rem;line-height:1.35}
+    .step p{margin:0;color:var(--muted);font-size:.93rem;line-height:1.6}
+    .footer{border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:.82rem}
+    @media(max-width:950px){.layout{gap:36px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.photo-card{position:static}}
+    @media(max-width:850px){.fact{padding:16px}}
+    @media(max-width:650px){.wrap{width:calc(100% - 36px)}.nav{min-height:60px}.nav-links{gap:12px}.hero{padding:36px 0}.layout{grid-template-columns:1fr;gap:28px}.photo-card{max-width:290px;grid-row:1}.photo-card img{max-height:280px}.facts{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px}.fact:nth-child(2){border-right:0}.fact:nth-child(-n+2){border-bottom:1px solid var(--line)}.fact strong{font-size:1.75rem}.section-head{display:block}.section-head h2{margin-bottom:8px}}
+
+    .photo-card{position:static}
+    .photo-mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+    .photo-mosaic .main-portrait{grid-column:1/-1;width:100%;height:auto;max-height:none;aspect-ratio:4/5;object-fit:cover}
+    .photo-mosaic .activity-photo{width:100%;height:auto;max-height:none;aspect-ratio:4/3;object-fit:cover;object-position:center;border-radius:8px}
+    @media(max-width:650px){.photo-card{width:100%;max-width:380px;margin-inline:auto}.photo-mosaic .main-portrait{max-height:380px}}
+    @media(max-width:940px){.model-grid{grid-template-columns:1fr 1fr;gap:20px}.model-grid:before{display:none}.model-step{padding-top:18px}.model-step:before{top:0}.journey-scroll{overflow-x:auto}.journey-track{display:flex;min-width:max-content}.milestone{flex:0 0 146px;width:146px}}
+    @media(max-width:640px){.model-grid{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+    /* Single-track career timeline with an expandable story below. */
+    .journey-intro{max-width:760px;margin:0 0 22px;color:var(--muted)}
+    .journey-board{background:var(--white);border:1px solid var(--line);border-radius:20px;box-shadow:0 16px 36px #17263a0a;overflow:hidden}
+    .journey-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 22px 0;color:var(--muted);font-size:.84rem}
+    .journey-controls{display:flex;gap:8px;align-items:center}
+    .journey-arrow{border:1px solid var(--line);background:white;color:var(--blue);font:inherit;font-weight:700;width:38px;height:38px;border-radius:9px;cursor:pointer}
+    .journey-arrow:hover{background:var(--soft)}.journey-arrow:disabled{opacity:.35;cursor:default}
+    .journey-scroll{overflow-x:hidden;scrollbar-color:#b4c8df #f1f5f9;padding:12px 22px 20px;scroll-padding:22px;overscroll-behavior-inline:contain}
+    .journey-track{display:grid;grid-template-columns:repeat(6,minmax(110px,1fr));position:relative;min-width:0;width:100%;gap:0;align-items:stretch}
+    .journey-track:before{content:"";position:absolute;top:17px;left:62px;right:62px;height:2px;background:#b9cce3}
+    .milestone{position:relative;width:auto;border:0;background:transparent;text-align:center;padding:0 8px 10px;display:flex;align-items:center;flex-direction:column;cursor:pointer;color:var(--ink);font:inherit;line-height:1.35;border-radius:10px}
+    .milestone:hover{background:#f5f8fc}.milestone:focus-visible,.journey-arrow:focus-visible,.reference-button:focus-visible,.close-reference:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+    .milestone-dot{display:grid;place-items:center;position:relative;width:35px;height:35px;border:2px solid #b9cce3;background:white;color:var(--blue);border-radius:50%;font-size:.77rem;font-weight:800;margin-bottom:12px;transition:background .15s,border .15s}
+    .milestone[aria-pressed="true"] .milestone-dot{background:var(--blue);border-color:var(--blue);color:white;box-shadow:0 0 0 4px #dce9f8}
+    .milestone[aria-pressed="true"] .milestone-name{color:var(--blue)}
+    .milestone-year{font-size:.72rem;color:var(--muted);font-weight:750;margin-bottom:6px;min-height:1em}
+    .milestone-name{font-size:.88rem;font-weight:750;line-height:1.35}
+    .milestone.future .milestone-dot{border-style:dashed;font-size:1.05rem}
+    .journey-stories{border-top:1px solid var(--line);background:linear-gradient(180deg,#f9fbfe,#fff 180px);padding:30px 34px 34px}
+    .story{max-width:960px;margin:0 auto 30px}.story:last-child{margin-bottom:0}.story[hidden]{display:none}
+    .story-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--blue);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;font-weight:750}
+    .story-tag{padding:4px 9px;background:#e8f0fa;border-radius:5px;letter-spacing:.04em}
+    .story h3{margin:10px 0 14px;font-size:clamp(1.45rem,3vw,2rem);line-height:1.2;letter-spacing:-.035em}
+    .story p{margin:0 0 13px;color:var(--muted);font-size:1rem;line-height:1.75}.story strong{color:var(--ink)}
+    .story-takeaway{margin:20px 0 0;border-left:3px solid var(--blue);padding:10px 15px;background:var(--soft);border-radius:0 8px 8px 0;font-size:.92rem;color:var(--muted)}
+    .story-takeaway strong{color:var(--blue)}
+    .reference-card{display:flex;align-items:center;gap:18px;margin-top:22px;border:1px solid var(--line);border-radius:12px;background:white;padding:16px;flex-wrap:wrap}
+    .reference-copy{flex:1;min-width:160px}.reference-copy strong{display:block}.reference-copy p{font-size:.88rem;margin:4px 0 0}
+    .reference-preview{width:125px;max-width:100%;height:150px;object-fit:contain;background:#f2f5f9;border:1px solid var(--line);border-radius:7px;display:block}
+    .reference-button{border:1px solid var(--blue);border-radius:7px;color:var(--blue);background:white;font:inherit;font-size:.86rem;font-weight:700;padding:8px 13px;cursor:pointer}
+    .reference-button[hidden],.reference-preview[hidden]{display:none}
+    .story-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:24px auto 0;max-width:960px;border-top:1px solid var(--line);padding-top:17px}
+    .story-nav button{font:inherit;font-size:.86rem;font-weight:700;padding:9px 14px;border:1px solid var(--line);border-radius:8px;color:var(--blue);background:white;cursor:pointer}.story-nav button:disabled{opacity:.35;cursor:default}
+    .story-counter{font-size:.8rem;color:var(--muted)}
+    .reference-dialog{border:0;border-radius:14px;background:white;color:var(--ink);max-width:min(94vw,1000px);max-height:94vh;padding:14px;box-shadow:0 20px 100px #0005}.reference-dialog::backdrop{background:#0b1528cc}.reference-dialog img{display:block;max-width:100%;max-height:78vh;object-fit:contain;margin:auto}.reference-dialog-header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:2px 2px 12px}.close-reference{background:var(--soft);border:0;border-radius:7px;font:inherit;font-weight:750;padding:6px 12px;cursor:pointer}
+    @media(max-width:650px){.journey-stories{padding:24px 18px}.journey-scroll{padding-inline:12px}.journey-toolbar{padding-inline:14px}.milestone{flex-basis:139px;width:139px}.journey-track:before{left:69px;right:69px}.story p{font-size:.96rem}.journey-toolbar>span{max-width:180px}.story-nav button{padding:8px 10px}}
+    @media(prefers-reduced-motion:reduce){.milestone-dot{transition:none}}
+  
+/* Compact six-chapter timeline: every milestone fits within the viewport. */
+.journey-scroll{overflow:visible;padding:20px 20px 24px}
+.journey-track{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));min-width:0;width:100%}
+.journey-track:before{left:8.333333%;right:8.333333%;top:17px}
+.milestone{width:100%;min-width:0;flex:auto;padding-inline:5px}
+.milestone-year,.milestone-name{max-width:100%;overflow-wrap:normal}
+.story.chapter>h3{margin-bottom:26px}
+.year-story{display:grid;grid-template-columns:140px minmax(0,1fr);gap:24px;padding-bottom:24px;position:relative}
+.year-story:not(:last-child){margin-bottom:8px}
+.year-label{font-size:.84rem;font-weight:800;color:var(--blue);padding-top:5px;text-align:right;line-height:1.4}
+.year-content{position:relative;border-left:2px solid #d5e3f2;padding:0 0 8px 24px;min-width:0}
+.year-content:before{content:"";position:absolute;left:-6px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px #e6eef8}
+.year-content h4{font-size:1.25rem;line-height:1.35;letter-spacing:-.02em;margin:8px 0 12px;color:var(--ink)}
+.year-content .story-tag{background:transparent;padding:0;font-size:.7rem;letter-spacing:.08em}
+.year-content .story-takeaway{margin-top:16px}
+.year-content .reference-card{padding:10px 14px;margin-top:14px}
+.story-nav[hidden]{display:none}
+.photo-card{max-width:380px;justify-self:center;width:100%}
+.photo-mosaic{display:block}
+@media(max-width:650px){
+ .nav{gap:10px;flex-wrap:wrap;padding:10px 0}.nav-links{gap:10px}
+ .journey-scroll{padding:16px 5px 12px}.journey-toolbar>span{max-width:none}
+ .milestone{padding-inline:2px}.milestone-dot{width:28px;height:28px;font-size:.68rem;margin-bottom:8px}
+ .journey-track:before{top:13px}.milestone-year{font-size:clamp(.53rem,1.8vw,.72rem);white-space:normal;overflow-wrap:anywhere;letter-spacing:-.025em}
+ .milestone-name{font-size:clamp(.58rem,2.1vw,.78rem);overflow-wrap:anywhere}
+ .year-story{display:block;padding-bottom:22px}.year-label{text-align:left;margin-bottom:12px;padding:0}
+ .year-content{margin-left:4px;padding-left:17px}.year-content h4{font-size:1.12rem}
+ .story-nav{gap:5px}.story-nav button{font-size:.72rem;padding:8px 6px}
+ .photo-card{max-width:260px}.photo-mosaic .main-portrait{max-height:300px}
+}
+
+/* Compact competency profile beneath the portrait */
+.portrait-competencies{margin-top:16px;padding-top:15px;border-top:1px solid var(--line)}
+.portrait-competencies h2{margin:0 0 11px;font-size:.73rem;letter-spacing:.11em;text-transform:uppercase;color:var(--blue);font-weight:750}
+.portrait-competencies dl{margin:0;display:grid;gap:12px}
+.portrait-competencies dt{font-size:.82rem;font-weight:700;color:var(--ink);margin:0 0 3px}
+.portrait-competencies dd{font-size:.78rem;line-height:1.55;color:var(--muted);margin:0;overflow-wrap:anywhere}
+@media(max-width:650px){.photo-card{max-width:380px}.portrait-competencies dl{gap:10px}}
+
+/* Static story photographs. No links, lightboxes or zoom controls. */
+.story-with-photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,31%);gap:24px;align-items:start}
+.story-photo{margin:0;min-width:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;align-self:start}
+.story-photo img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;border-radius:6px;cursor:default}
+.story-photo figcaption{font-size:.77rem;line-height:1.45;color:var(--muted);padding:8px 4px 2px}
+.story-photo[hidden],.story-photo-stack[hidden]{display:none}
+.story-photo-stack{display:grid;gap:12px;min-width:0;align-content:start}
+.story-photo-stack .story-photo{width:100%}
+@media(max-width:850px){.story-photo-stack{width:min(100%,480px);grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+@media(max-width:420px){.story-photo-stack{grid-template-columns:minmax(0,1fr);width:min(100%,320px)}}
+.story-with-photo.no-photo{grid-template-columns:minmax(0,1fr)}
+@media(max-width:850px){.story-with-photo{grid-template-columns:minmax(0,1fr)}.story-photo{width:min(100%,320px);justify-self:start}}
+
+.reference-card[hidden]{display:none!important}
+
+/* Compact static photographs beneath the aerospace career story. */
+.story-with-photo.story-with-photo-below{grid-template-columns:minmax(0,1fr);gap:16px}
+.career-schedule-gallery.story-photo-stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:min(100%,720px);margin:0 auto 2px 0}
+.career-schedule-gallery .story-photo{width:100%;padding:6px;min-width:0}
+.career-schedule-gallery .story-photo img{width:100%;height:130px;object-fit:contain;max-height:130px}
+.career-schedule-gallery[hidden]{display:none}
+@media(max-width:600px){.career-schedule-gallery.story-photo-stack{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.career-schedule-gallery .story-photo img{height:110px;max-height:110px}}
+
+/* Collins career images: portrait beside text, two compact schedules underneath. */
+.collins-schedule-layout{margin-top:16px}
+.career-schedule-gallery.story-photo-stack{grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,560px)}
+.collins-photo-layout .story-photo img{max-height:290px}
+.evms-illustration{margin:18px 0}
+.evms-illustration .story-photo{width:100%;max-width:760px;padding:10px}
+.evms-illustration .story-photo img{max-height:420px;object-fit:contain}
+.evms-illustration[hidden],.collins-schedule-layout[hidden]{display:none}
+@media(max-width:850px){.evms-illustration .story-photo{width:100%}.collins-schedule-layout .career-schedule-gallery{width:100%}}
+
+/* Career experience model: evidence-based progression, synchronized with chapters. */
+.experience-radar{border-top:1px solid var(--line);padding:26px 34px 28px;background:#fff}
+.radar-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:16px}
+.radar-heading h3{margin:0 0 4px;font-size:1.3rem;letter-spacing:-.03em;line-height:1.35}
+.radar-heading p{margin:0;color:var(--muted);font-size:.87rem;line-height:1.55;max-width:640px}
+.radar-tabs{display:flex;flex-shrink:0;gap:3px;background:#f0f4f9;border:1px solid var(--line);padding:3px;border-radius:9px}
+.radar-tabs button{border:0;border-radius:6px;padding:7px 12px;color:var(--muted);font:inherit;font-weight:650;font-size:.81rem;background:transparent;cursor:pointer}
+.radar-tabs button[aria-pressed=true]{background:white;color:var(--blue);box-shadow:0 1px 4px #17263a18}
+.radar-tabs button:focus-visible,.matrix-cell:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.radar-stage{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px;color:var(--blue);font-size:.8rem;font-weight:750;letter-spacing:.04em}
+.radar-stage span:first-child{background:#e8f0fa;padding:4px 9px;border-radius:5px}
+.radar-layout{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:22px;align-items:center}
+.radar-chart-wrap{min-width:0;background:#f8fafc;border:1px solid #e6edf5;border-radius:14px;padding:8px 8px 12px}
+.radar-svg{width:100%;height:auto;display:block;max-height:380px;overflow:visible}
+.radar-svg .radar-axis-label{fill:var(--ink);font-weight:650;font-size:13px}
+.radar-svg .radar-tick{fill:#738297;font-size:10px;font-weight:650}
+.radar-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 16px;font-size:.73rem;color:var(--muted);line-height:1.4;padding:0 8px 4px}
+.radar-legend span{display:inline-flex;align-items:center;gap:6px}
+.radar-swatch{display:inline-block;width:17px;height:9px;border:2px solid #245ba1;background:#245ba12a;border-radius:2px}
+.radar-swatch.previous{background:transparent;border:0;border-top:2px dashed #8295ae;border-radius:0;height:0}
+.radar-swatch.open-growth{background:transparent;border:0;border-top:2px dotted #9db6d2;border-radius:0;height:0}.radar-legend [hidden]{display:none}
+.radar-evidence{min-width:0;display:grid;gap:8px}
+.radar-item{border-bottom:1px solid #e8edf4;padding:0 0 8px}
+.radar-item:last-child{border-bottom:0;padding-bottom:0}
+.radar-item-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;line-height:1.35}
+.radar-item-heading strong{font-size:.83rem;color:var(--ink)}
+.radar-level{flex-shrink:0;display:flex;align-items:center;gap:6px;color:var(--blue);font-size:.75rem;font-weight:750}
+.radar-level.open-level{font-size:1.05rem;border:1px dashed #9db6d2;border-radius:6px;min-width:28px;justify-content:center;padding:1px 5px}.radar-bars{display:flex;gap:3px}
+.radar-bars i{width:13px;height:7px;background:#e6edf5;border-radius:2px;display:block}
+.radar-bars i.filled{background:var(--blue)}
+.radar-item p{margin:4px 0 0;font-size:.78rem;color:var(--muted);line-height:1.45}
+.radar-method{margin:16px 0 0;border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:.76rem;line-height:1.55}
+.radar-method summary{cursor:pointer;color:var(--blue);font-weight:700;list-style-position:inside;margin-bottom:5px}
+.radar-method p{margin:6px 0}
+.radar-scale{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:12px 0 4px}
+.radar-scale div{border:1px solid var(--line);border-radius:8px;padding:8px;line-height:1.4}
+.radar-scale strong{display:block;color:var(--blue);font-size:1.1rem}
+.radar-scale b{display:block;color:var(--ink);font-size:.75rem;margin-bottom:3px}
+.radar-view[hidden],.matrix-view[hidden]{display:none!important}
+.matrix-view{min-width:0}
+.radar-matrix{border-collapse:separate;border-spacing:4px;width:100%;table-layout:fixed;font-size:.78rem}
+.radar-matrix th{text-align:center;font-weight:700;color:var(--muted);line-height:1.35;padding:5px 1px}
+.radar-matrix th:first-child{width:31%;text-align:left;color:var(--ink);font-size:.8rem;overflow-wrap:anywhere}
+.radar-matrix thead th:first-child{color:var(--muted);font-size:.72rem}
+.radar-matrix th.selected{color:var(--blue)}
+.radar-matrix td{padding:0;text-align:center}
+.matrix-cell{display:block;width:100%;border:1px solid transparent;border-radius:6px;padding:10px 0;cursor:pointer;font:inherit;font-weight:750;color:#244267;line-height:1.3;background:#edf2f7}
+.matrix-cell.level-1{background:#e0eaf7}.matrix-cell.level-2{background:#b9d1ef}.matrix-cell.level-3{background:#6f9ed6;color:#102b4b}.matrix-cell.level-4{background:#245ba1;color:white}
+.matrix-cell.selected{outline:2px solid #245ba1;outline-offset:1px}
+.matrix-caption{font-size:.77rem;color:var(--muted);margin:8px 0 0}
+@media(max-width:850px){.radar-layout{grid-template-columns:minmax(0,1fr);gap:18px}.radar-chart-wrap{width:100%;max-width:560px;justify-self:center}.radar-evidence{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}.experience-radar{padding:22px}}
+@media(max-width:520px){.experience-radar{padding:18px 12px}.radar-heading{flex-wrap:wrap;gap:12px}.radar-heading h3{font-size:1.15rem}.radar-evidence{grid-template-columns:minmax(0,1fr);gap:8px}.radar-svg .radar-axis-label{font-size:14px}.radar-chart-wrap{padding:3px 1px 8px}.radar-matrix{border-spacing:3px;font-size:.72rem}.radar-matrix th:first-child{width:33%;font-size:.71rem}.radar-matrix th small{font-size:.58rem}.matrix-cell{padding:9px 0}.radar-scale{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+.matrix-cell.level-future{background:#fff;border:1px dashed #91a9c5;color:var(--blue)}
+.future-summary{margin:14px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#f8fafc;color:var(--muted);font-size:.84rem;line-height:1.55}
+.future-summary strong{color:var(--ink)}
+#matrix-future-goals[hidden]{display:none!important}
+.future-question{fill:#245ba1;font-size:43px;font-weight:750;text-anchor:middle;dominant-baseline:central;paint-order:stroke;stroke:#f8fafc;stroke-width:6px;stroke-linejoin:round}
+.radar-item .future-direction{color:var(--ink);margin-top:5px;font-size:.81rem}
+.radar-item .future-direction strong{color:var(--blue)}
+.future-phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.future-phase{border:1px solid var(--line);padding:15px;border-radius:10px;background:white}
+.future-phase b{display:block;color:var(--blue);font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}
+.future-phase h5{font-size:.95rem;margin:0 0 6px;line-height:1.4}
+.future-phase p{font-size:.84rem;margin:0!important;line-height:1.55}
+@media(max-width:600px){.future-phases{grid-template-columns:1fr}.radar-matrix th:first-child{width:29%}.radar-matrix th small{font-size:.54rem}.radar-matrix th{overflow-wrap:anywhere}.radar-matrix{border-spacing:2px}.matrix-cell{min-width:0}}
+.contact-link{display:inline-flex;align-items:center;gap:9px;background:#fff;max-width:100%;overflow-wrap:anywhere}.contact-link svg,.nav-links svg{flex-shrink:0;vertical-align:middle}.nav-links{align-items:center}.contact-link span{min-width:0}
+</style>
+<meta name="robots" content="noindex, nofollow"/>
+<style>
+/* Portfolio entry screen */
+#portfolio-content[hidden],#access-screen[hidden]{display:none!important}
+.access-screen{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:32px 18px;background:radial-gradient(ellipse at 50% 0%,#e0ebf9 0%,#f4f7fb 65%)}
+.access-card{width:min(100%,460px);background:white;border:1px solid var(--line);border-radius:20px;padding:clamp(22px,6vw,42px);box-shadow:0 20px 70px #17263a12;line-height:1.55}
+.access-icon{width:50px;height:50px;display:grid;place-items:center;background:var(--soft);color:var(--blue);border-radius:13px;margin-bottom:24px}
+.access-card h1{font-size:clamp(1.7rem,5vw,2.2rem);letter-spacing:-.04em;margin:0 0 8px;line-height:1.2}
+.access-card .access-role{font-size:.77rem;letter-spacing:.035em;font-weight:650;color:var(--blue);line-height:1.55;margin:0 0 24px}
+.access-card p{color:var(--muted);font-size:.94rem;margin:0 0 16px;overflow-wrap:anywhere}
+.access-card a{color:var(--blue);font-weight:650;text-underline-offset:3px}
+.access-form label{display:block;font-size:.86rem;font-weight:650;margin-bottom:7px}
+.access-form input{width:100%;min-width:0;border:1px solid #b9c9dc;border-radius:8px;padding:12px 14px;background:white;color:var(--ink);font:inherit;font-size:1rem}
+.access-form input:focus{outline:2px solid var(--blue);outline-offset:2px}
+.access-form input[aria-invalid=true]{border-color:#b42318}
+.access-form button{width:100%;border:0;border-radius:8px;padding:12px 14px;margin-top:12px;background:var(--blue);color:white;font:inherit;font-weight:700;cursor:pointer}
+.access-form button:hover{background:#1b4c8c}.access-form button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.access-card .access-error{color:#b42318;min-height:1.4em;font-size:.84rem;margin:8px 0 0}
+.access-card .access-contact{border-top:1px solid var(--line);padding-top:18px;margin:12px 0 0;font-size:.88rem}
+</style>
+</head>
+<body>
+<section class="access-screen" id="access-screen" aria-labelledby="access-title">
+ <div class="access-card">
+  <div class="access-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></div>
+  <p class="eyebrow">Professional portfolio</p>
+  <h1 id="access-title">Franciszek Rząd</h1>
+  <p class="access-role">PROJECT MANAGER | R&amp;D | PRODUCT DEVELOPMENT &amp; MANUFACTURING</p>
+  <p>Welcome to my professional portfolio. Please enter the access password to continue.</p>
+  <form class="access-form" id="access-form">
+   <label for="access-password">Access password</label>
+   <input id="access-password" type="password" placeholder="Enter password" autocomplete="off" required aria-describedby="access-error"/>
+   <button type="submit">Access portfolio &rarr;</button>
+   <p class="access-error" id="access-error" role="status" aria-live="polite"></p>
+  </form>
+  <p class="access-contact">To request access to my portfolio, please email me at<br/><a href="mailto:franekrzy03@gmail.com?subject=Portfolio%20access%20request">franekrzy03@gmail.com</a>.</p>
+  <noscript><p>JavaScript must be enabled to use the password entry screen.</p></noscript>
+ </div>
+</section>
+<div id="portfolio-content" hidden inert>
+
+<header class="top">
+<nav aria-label="Main navigation" class="wrap nav">
+<a class="brand" href="#about">Franciszek Rząd</a>
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#timeline">Timeline</a>
+<a href="https://www.linkedin.com/in/franciszekrzad/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><rect width="24" height="24" rx="3" fill="#0a66c2"/><path fill="white" d="M5 9h3v10H5zM6.5 4.5a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M10 9h3v1.4c.7-1 1.7-1.6 3.2-1.6 3 0 3.8 1.9 3.8 4.6V19h-3v-5c0-1.5-.3-2.5-1.8-2.5S13 12.6 13 14v5h-3z"/></svg></a><a href="mailto:franekrzy03@gmail.com" aria-label="Email"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="22"><path fill="#4285f4" d="M2 6l4 3v12H2z"/><path fill="#34a853" d="M18 9l4-3v15h-4z"/><path fill="#ea4335" d="M6 4l6 4.5L18 4v5l-6 4.5L6 9z"/><path fill="#c5221f" d="M2 6V4a2 2 0 0 1 3.2-1.6L6 4v5z"/><path fill="#fbbc04" d="M18 4l.8-.6A2 2 0 0 1 22 5v1l-4 3z"/></svg></a>
+</div>
+</nav>
+</header>
+<main>
+<section aria-labelledby="about-title" class="hero wrap" id="about">
+<div class="layout">
+<div>
+<p class="eyebrow">About me</p>
+<h1 id="about-title">Franciszek Rząd</h1>
+<p class="role">PROJECT MANAGER | R&amp;D | PRODUCT DEVELOPMENT &amp; MANUFACTURING</p>
+<div class="bio">
+<div class="bio-block">
+<h3>Professionally</h3>
+<p>I am a project management professional with over 5 years of experience in international R&amp;D and sustaining projects, combining engineering knowledge with financial management, operational excellence, and leadership across functions. Currently, I work as a Project Leader at Diehl Controls, where I manage development and sustaining projects for international customers across the full product lifecycle, from quotation and development to implementation and serial production. My daily work includes project planning, budget control, cost optimization, and coordination across engineering, manufacturing, logistics, quality, and maintenance.</p>
+</div>
+<div class="bio-block">
+<h3>Beyond work</h3>
+<p>Outside of work, I like to stay active. I regularly play tennis and run, having completed several half marathons and 10K races. I also enjoy hybrid training that combines running with strength training. Sport helps me maintain discipline, energy, and consistency. I bring these qualities to my professional life as well.</p>
+</div>
+<div class="bio-block">
+<h3>Education &amp; development</h3>
+<p>I hold bachelor’s and master’s degrees in Management and Production Engineering from Wrocław University of Science and Technology, complemented by postgraduate studies in Management at the Warsaw School of Economics. Earlier in my career, at Collins Aerospace, I developed experience in aerospace R&amp;D, qualification testing, and engineering project coordination, and I created a Power BI dashboard based on Earned Value Management (EVM). I continuously invest in developing my knowledge in project management, decision making based on data, and process improvement.</p>
+</div>
+</div>
+<div class="next-note">
+            If you would like to learn more about my professional background, the <strong>next section presents my career timeline</strong> showing the key stages of my journey so far.
+          </div>
+<div class="actions">
+<a class="btn contact-link" href="https://www.linkedin.com/in/franciszekrzad/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><rect width="24" height="24" rx="3" fill="#0a66c2"/><path fill="white" d="M5 9h3v10H5zM6.5 4.5a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M10 9h3v1.4c.7-1 1.7-1.6 3.2-1.6 3 0 3.8 1.9 3.8 4.6V19h-3v-5c0-1.5-.3-2.5-1.8-2.5S13 12.6 13 14v5h-3z"/></svg><span>LinkedIn</span></a><a class="btn contact-link" href="mailto:franekrzy03@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="22"><path fill="#4285f4" d="M2 6l4 3v12H2z"/><path fill="#34a853" d="M18 9l4-3v15h-4z"/><path fill="#ea4335" d="M6 4l6 4.5L18 4v5l-6 4.5L6 9z"/><path fill="#c5221f" d="M2 6V4a2 2 0 0 1 3.2-1.6L6 4v5z"/><path fill="#fbbc04" d="M18 4l.8-.6A2 2 0 0 1 22 5v1l-4 3z"/></svg><span>franekrzy03@gmail.com</span></a>
+<a class="btn contact-link" href="./Franciszek%20Rz%C4%85d%20CV.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Franciszek Rząd CV (PDF)"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M6 2h8l5 5v15H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z" fill="#fff" stroke="#c62828" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 2v6h5" stroke="#c62828" stroke-width="1.6" stroke-linejoin="round"/><rect x="1" y="11" width="22" height="8" rx="2" fill="#c62828"/><text x="12" y="16.9" font-family="Arial,sans-serif" font-size="6.4" font-weight="bold" text-anchor="middle" fill="#fff">PDF</text></svg><span>View CV</span></a>
+<a class="btn" href="#timeline">Explore my journey</a>
+</div>
+</div>
+<figure class="photo-card">
+<div aria-label="Professional portrait" class="photo-mosaic">
+<img alt="Portrait of Franciszek Rząd" class="main-portrait" height="600" src="./ZdjecieFranek.jpg" width="480"/>
+</div>
+<figcaption>
+<strong>Franciszek Rząd</strong>
+<div aria-label="Core competencies" class="portrait-competencies">
+<h2>Core competencies</h2>
+<dl>
+<div><dt>Project &amp; Portfolio Management</dt><dd>R&amp;D &amp; Sustaining Projects · Project Lifecycle · Risk &amp; Change Management · EVM · PMBOK · PRINCE2</dd></div>
+<div><dt>Financial Management</dt><dd>BOM Costs · Profitability Analysis · Cost Optimization · Budget Control</dd></div>
+<div><dt>Engineering &amp; Operations</dt><dd>PLM · NPI · Manufacturing · Capacity Planning · Continuous Improvement</dd></div>
+<div><dt>Digitalization &amp; Analytics</dt><dd>Power BI · Excel &amp; Power Query · MS Project · Jira · VBA · SAP ERP · KPI Reporting</dd></div>
+<div><dt>Leadership &amp; Communication</dt><dd>Cross-functional Leadership · Stakeholder Management · Negotiations</dd></div>
+<div><dt>Languages</dt><dd>Polish (Native) · English (Advanced)</dd></div>
+</dl>
+</div>
+</figcaption>
+</figure>
+</div>
+<section aria-labelledby="experience-model-title" class="experience-model" id="timeline">
+<p class="eyebrow">Experience model</p>
+<div class="section-head"><h2 id="experience-model-title">How my experience evolved over time</h2></div>
+<p class="journey-intro">Six chapters, one continuous journey. The story starts even before university, with the early interests and choices that shaped the direction of my career.</p>
+<div class="journey-board"><div class="journey-toolbar"><span>School years to Present · Select a chapter to explore my journey.</span></div><div class="journey-scroll"><div aria-label="Career chapters" class="journey-track" role="group"><button aria-controls="chapter-0" aria-pressed="true" class="milestone" type="button"><span class="milestone-dot">00</span><span class="milestone-year">Up to 2013</span><span class="milestone-name">Beginnings</span></button><button aria-controls="chapter-1" aria-pressed="false" class="milestone" type="button"><span class="milestone-dot">01</span><span class="milestone-year">2013–2018</span><span class="milestone-name">Foundations</span></button><button aria-controls="chapter-2" aria-pressed="false" class="milestone" type="button"><span class="milestone-dot">02</span><span class="milestone-year">2019–2021</span><span class="milestone-name">Technical growth</span></button><button aria-controls="chapter-3" aria-pressed="false" class="milestone" type="button"><span class="milestone-dot">03</span><span class="milestone-year">2021–2025</span><span class="milestone-name">Collins</span></button><button aria-controls="chapter-4" aria-pressed="false" class="milestone" type="button"><span class="milestone-dot">04</span><span class="milestone-year">2025–Present</span><span class="milestone-name">Diehl</span></button><button aria-controls="chapter-5" aria-pressed="false" class="milestone future" type="button"><span class="milestone-dot">?</span><span class="milestone-year">Future</span><span class="milestone-name">Next chapter</span></button></div></div><section class="experience-radar" id="experience-radar" aria-labelledby="radar-title">
+ <div class="radar-heading"><div><h3 id="radar-title">Experience development model</h3><p>Explore how my experience accumulated across six professional dimensions. Choose a career chapter above to see the profile at that stage, or select the question mark to explore my future ambitions.</p></div><div class="radar-tabs" role="group" aria-label="Experience chart view"><button type="button" id="show-radar" aria-pressed="true" aria-controls="radar-view">Radar</button><button type="button" id="show-matrix" aria-pressed="false" aria-controls="matrix-view">Matrix</button></div></div>
+ <div class="radar-stage" id="radar-stage" aria-live="polite"><span>Chapter 04</span><span>2025 to Present · Diehl Controls</span></div>
+ <div class="radar-view" id="radar-view"><div class="radar-layout">
+  <div class="radar-chart-wrap"><svg class="radar-svg" id="radar-svg" viewBox="0 0 520 398" role="img" aria-labelledby="radar-svg-title radar-svg-desc"><title id="radar-svg-title">Professional experience radar</title><desc id="radar-svg-desc">Six dimensions of experience at the selected career stage. The dotted outer contour represents open possibilities for further growth, not a rating.</desc><g id="radar-grid"></g><polygon id="radar-previous" fill="none" stroke="#8295ae" stroke-width="2" stroke-dasharray="5 5" stroke-linejoin="round"/><polygon id="radar-current" fill="#245ba1" fill-opacity="0.16" stroke="#245ba1" stroke-width="2.6" stroke-linejoin="round"/><g id="radar-points"></g><g id="radar-labels"></g><text id="future-question" class="future-question" x="260" y="197" style="display:none">?</text></svg><div class="radar-legend"><span><i class="radar-swatch" id="current-swatch"></i> <span id="current-legend-label">Selected stage</span></span><span id="previous-legend"><i class="radar-swatch previous"></i> Previous stage</span><span><i class="radar-swatch open-growth"></i> Further growth</span></div></div>
+  <div class="radar-evidence" id="radar-evidence" aria-label="Experience levels and supporting evidence"></div>
+ </div></div>
+ <div class="matrix-view" id="matrix-view" hidden><table class="radar-matrix" id="radar-matrix"><caption class="matrix-caption" style="caption-side:bottom;text-align:left">Select a cell to explore that career stage. Each level represents cumulative experience, not a measured skill percentage.</caption></table><div class="future-summary"><strong>Future · An open chapter</strong><br>Experience is a starting point, not a ceiling. I know the direction I want to grow in, but I remain open to new opportunities, unexpected challenges, and different career paths.</div><div class="radar-evidence" id="matrix-future-goals" hidden style="margin-top:16px"></div></div>
+ <details class="radar-method"><summary>How to read this model</summary><p>This is a qualitative, self-assessed career model based on the milestones described below. Levels reflect the scope of experience demonstrated by the end of each stage, not proficiency percentages, certifications or independent assessments. Experience is cumulative, so a level may remain unchanged as responsibilities evolve.</p><div class="radar-scale"><div><strong>0</strong><b>Not yet evidenced</b>No professional experience documented in this area.</div><div><strong>1</strong><b>Foundation</b>Learning and initial exposure.</div><div><strong>2</strong><b>Application</b>Applying knowledge in practice.</div><div><strong>3</strong><b>Ownership</b>Responsibility for deliverables or activities.</div><div><strong>4</strong><b>Broader scope</b>Portfolio, business or organizational impact, with room for continued growth.</div></div><p>The school years are a creative starting point, not a professional skills assessment. The levels describe experience demonstrated so far. Level 4 represents broader responsibility, not mastery or a maximum. The dotted outer contour and question marks represent open possibilities for further growth, not an additional numerical level. The future chapter shows the latest experience profile for context without forecasting future ratings.</p></details>
+ <noscript><p>Enable JavaScript to explore the interactive experience model.</p></noscript>
+</section>
+<div class="journey-stories" id="journey-stories"><section aria-labelledby="chapter-title-0" class="story chapter" id="chapter-0"><div class="story-meta"><span>Up to 2013</span><span class="story-tag">Chapter 00</span></div><h3 id="chapter-title-0">School years and the first career choice</h3><article aria-labelledby="story-title-0" class="year-story" id="story-0"><div class="year-label">School years</div><div class="year-content"><div class="story-meta"><span class="story-tag">Early direction</span></div><h4 id="story-title-0">From drawing and architecture to a technical path</h4><p>Before university, I spent four years drawing and for a long time imagined that my future would be connected with architecture. I enjoyed the creative side of it, the discipline of regular practice, and the idea of designing something meaningful.</p><p>Over time, I realized that I was just as interested in technical and analytical thinking as in creativity. That reflection led me to choose a technical route at <strong>Wrocław University of Science and Technology</strong>, where I could combine structured problem solving with a broader understanding of people, processes, and organizations.</p><div class="story-takeaway"><strong>Key takeaway:</strong> A creative starting point that later evolved into a technical and managerial career path.</div></div></article></section><section aria-labelledby="chapter-title-1" class="story chapter" id="chapter-1"><div class="story-meta"><span>2013–2018</span><span class="story-tag">Chapter 01</span></div><h3 id="chapter-title-1">Engineering studies and first industrial experience</h3><article aria-labelledby="story-title-1" class="year-story" id="story-1"><div class="year-label">2013–2017</div><div class="year-content"><div class="story-with-photo"><div class="story-copy"><div class="story-meta"><span class="story-tag">Education</span></div><h4 id="story-title-1">Where engineering met management</h4><p>When choosing my degree, I was looking for something that would combine technical knowledge with the human and organizational side of business. <strong>Management and Production Engineering</strong> at Wrocław University of Science and Technology was exactly that combination. I particularly valued the university’s emphasis on practical engineering and technical subjects alongside management.</p><p>After my first year of studies, I decided that I wanted to gain industrial experience as well as academic knowledge. Rather than waiting until graduation, I began looking for internships that would let me understand how a real manufacturing environment operates.</p><div class="story-takeaway"><strong>Key takeaway:</strong> The beginning of a career built around both people and technology.</div></div><figure class="story-photo"><img alt="Engineering studies photograph" data-photo-base="Inzynierka" decoding="async" src="./Inzynierka.jpg"/><figcaption>Engineering studies</figcaption></figure></div></div></article><article aria-labelledby="story-title-2" class="year-story" id="story-2"><div class="year-label">2017</div><div class="year-content"><div class="story-meta"><span class="story-tag">BEng milestone</span></div><h4 id="story-title-2">Turning production records into useful data</h4><p>For my engineering thesis, I developed an application for monitoring the production of sleeves and shafts. The idea was to replace paper records with a more digital approach, allowing production data from each shift to be entered and consolidated across the plant.</p><p>Inspired by the Manufacturing Execution Systems (MES) available at the time, I wanted to translate everyday production activities into straightforward performance indicators such as changeover times and quantities produced. The data could then be visualized through Excel charts and reviewed during daily production meetings.</p><p>The project showed me how even a relatively simple digital tool could make operational information easier to collect, interpret, and discuss. It also sparked my interest in using data to improve processes, which later became an important part of my professional work.</p><div class="story-takeaway"><strong>Key takeaway:</strong> A first step towards digitalization, production analytics, and performance management.</div></div></article><article aria-labelledby="story-title-3" class="year-story" id="story-3"><div class="year-label">2017–2018</div><div class="year-content"><div class="story-with-photo"><div class="story-copy"><div class="story-meta"><span class="story-tag">First industrial experience</span></div><h4 id="story-title-3">Learning how production works in practice</h4><p>I completed two summer internships at <strong>COM40</strong>, returning for a second year to build on my first experience. Working close to manufacturing operations gave me a better understanding of how production, quality, maintenance, and process improvement come together in a real factory.</p><p>Both placements ended with positive feedback, and I received a reference letter. This was an important early encouragement to continue developing in industrial engineering and to look for further opportunities to apply what I was learning.</p><div class="reference-card" data-reference-fallback="true" hidden=""><div class="reference-copy"><strong>COM40 · Reference letter</strong><p class="reference-status">Reference letter available on request.</p></div></div><div class="story-takeaway"><strong>Key takeaway:</strong> My first practical experience and the value of learning directly from production teams.</div></div><figure class="story-photo"><img alt="COM40 reference letter" data-photo-base="ListReferencyjny1" decoding="async" src="./ListReferencyjny1.jpg"/><figcaption>COM40 · Reference letter</figcaption></figure></div></div></article></section><section aria-labelledby="chapter-title-2" class="story chapter" id="chapter-2"><div class="story-meta"><span>2019–2021</span><span class="story-tag">Chapter 02</span></div><h3 id="chapter-title-2">Master’s studies and broader technical growth</h3><article aria-labelledby="story-title-4" class="year-story" id="story-4"><div class="year-label">2019–2021</div><div class="year-content"><div class="story-with-photo"><div class="story-copy"><div class="story-meta"><span class="story-tag">Education &amp; engineering</span></div><h4 id="story-title-4">Building a broader technical foundation</h4><p>During my master’s studies, I continued to develop practical engineering experience through additional internships at <strong>Danfoss Power Solutions</strong> and <strong>Collins Aerospace</strong>. These opportunities exposed me to different manufacturing environments and helped me understand how engineering, production monitoring, quality, and continuous improvement are applied in practice.</p><p>At Collins Aerospace, I worked on technical documentation, production fixtures, and digital tools supporting operational processes. My master’s thesis focused on creating a catalogue of elementary objects for simulation software, further strengthening my interest in structured approaches to solving problems and production systems.</p><div class="story-takeaway"><strong>Key takeaway:</strong> Combining university studies with practical engineering experience in different industries.</div></div><figure class="story-photo"><img alt="Master’s studies photograph" data-photo-base="Magisterka" decoding="async" src="./Magisterka.jpg"/><figcaption>Master’s studies</figcaption></figure></div></div></article></section><section aria-labelledby="chapter-title-3" class="story chapter" id="chapter-3"><div class="story-meta"><span>2021–2025</span><span class="story-tag">Chapter 03</span></div><h3 id="chapter-title-3">From technical involvement to project coordination</h3><article aria-labelledby="story-title-5" class="year-story" id="story-5"><div class="year-label">2021 onward</div><div class="year-content"><div class="story-meta"><span class="story-tag">Technical foundations</span></div><h4 id="story-title-5">From engineering tests to the bigger picture</h4><p>After joining the Collins Starter development programme, I became directly involved in aerospace qualification testing, test setup preparation, test execution, technical analysis, and Qualification Test Reports (QTRs). Working with engineering teams helped me understand the technical complexity behind aerospace products and the importance of root cause analysis.</p><p>As I gained experience, I increasingly wanted to understand the broader context of each technical activity, why a project was initiated, how its scope and resources were defined, and how decisions affected the final outcome. This was the moment I realized that <strong>project management</strong> was the direction I wanted to pursue, without losing the technical foundation I had already built.</p><div class="story-takeaway"><strong>Key takeaway:</strong> Choosing a professional direction that connects technical understanding with leadership and coordination.</div></div></article><article aria-labelledby="story-title-6" class="year-story" id="story-6"><div class="year-label">2022–2023</div><div class="year-content"><div class="story-with-photo"><div class="story-copy"><div class="story-meta"><span class="story-tag">Postgraduate studies</span></div><h4 id="story-title-6">A new perspective on management</h4><p>One of my most important personal milestones was undertaking postgraduate management studies at the <strong>Warsaw School of Economics (SGH)</strong>. Balancing professional responsibilities with additional education was a meaningful challenge and a valuable experience.</p><p>Beyond the academic knowledge, I particularly appreciated meeting people with different professional backgrounds, learning about their career paths, and exchanging perspectives on leadership and business. These conversations helped me reflect on my own development and identify skills and approaches I wanted to strengthen.</p><p>My postgraduate studies complemented my engineering education with a broader understanding of managerial competencies and business processes.</p><div class="story-takeaway"><strong>Key takeaway:</strong> Learning from diverse professional perspectives and investing in my development as a manager over the long term.</div></div><div aria-label="SGH photographs" class="story-photo-stack"><figure class="story-photo"><img alt="Postgraduate studies at SGH, photograph 1" data-photo-base="SGH1" decoding="async" src="./SGH1.jpg"/></figure><figure class="story-photo"><img alt="Postgraduate studies at SGH, photograph 2" data-photo-base="SGH2" decoding="async" src="./SGH2.jpg"/></figure></div></div></div></article><article aria-labelledby="story-title-7" class="year-story" id="story-7"><div class="year-label">2021–2025</div><div class="year-content"><div class="story-with-photo collins-photo-layout"><div class="story-copy"><div class="story-meta"><span class="story-tag">Career development</span></div><h4 id="story-title-7">Taking ownership of aerospace projects</h4><p>My transition towards project management was deliberate. I participated in multiple GAP assessments, reviewed the competencies needed for the role, and took the initiative to plan and track my own professional development through an <strong>MS Project schedule</strong>. Alongside my postgraduate studies and practical experience, this helped me progress into the Project Coordinator role at Collins Aerospace.</p><p>I managed R&amp;D projects involving aircraft seating and ice protection systems while remaining directly involved in slat and flap gearbox endurance testing. My responsibilities included scheduling, cost estimation, resource coordination, milestones, and risk management.</p><p>Across my aerospace experience, I participated in five qualification test campaigns and prepared more than eight Qualification Test Reports across multiple business units. I also served as Deputy CORE Leader and CORE Pilot, contributing to process standardization and continuous improvement.</p><div class="story-takeaway"><strong>Key takeaway:</strong> Building project management expertise without losing the connection to engineering.</div></div><figure class="story-photo"><img alt="My time at Collins Aerospace" data-photo-base="Collins1" decoding="async" src="./Collins1.jpg"/></figure></div><div class="story-with-photo story-with-photo-below collins-schedule-layout"><div aria-label="Professional development schedule photographs" class="story-photo-stack career-schedule-gallery"><figure class="story-photo"><img alt="Professional development in Microsoft Project, illustration 1" data-photo-base="MSDoswiadczenie" decoding="async" src="./MSDoswiadczenie.jpg"/></figure><figure class="story-photo"><img alt="Professional development in Microsoft Project, illustration 3" data-photo-base="MSPDoswiadczenie3" decoding="async" src="./MSPDoswiadczenie3.jpg"/></figure></div></div></div></article><article aria-labelledby="story-title-8" class="year-story" id="story-8"><div class="year-label">During Collins</div><div class="year-content"><div class="story-meta"><span class="story-tag">Digitalization</span></div><h4 id="story-title-8">Making project portfolio performance visible</h4><p>Alongside my R&amp;D responsibilities, I wanted to improve how project information was presented and understood across the organization. I proposed and developed a <strong>Power BI project portfolio dashboard based on Earned Value Management (EVM)</strong>.</p><p>Using Power BI and Power Query, I brought together information from different areas and transformed it into a structured reporting model. I designed views around the needs of different organizational levels, highlighting relevant performance indicators, dependencies, and observations rather than simply presenting raw data.</p><p>The objective was to provide a clearer overview of project performance, budgets, and project schedules, making it easier to identify deviations and support informed decisions. For me, the initiative demonstrated how project management, analytical thinking, and digital tools can reinforce one another.</p><p>Some of the data was collected automatically using Power Automate flows. Power Query then combined information from multiple sources into a structured model for EVM calculations and reporting in Power BI.</p><p>Due to confidentiality requirements, I cannot share the original internal dashboard or its underlying project data. The illustration below presents a simplified conceptual model of my approach, showing how the different data flows, automated processes, and reporting views were connected. It is intended to convey the idea and design of the solution rather than reproduce its actual appearance.</p><div class="story-with-photo story-with-photo-below evms-illustration"><figure class="story-photo"><img alt="Simplified conceptual model of the EVM portfolio dashboard and data flows" data-photo-base="EVMSDashboard" decoding="async" src="./EVMSDashboard.png"/><figcaption>Illustrative concept only. Not an original company dashboard or actual project data.</figcaption></figure></div><div class="story-takeaway"><strong>Key takeaway:</strong> Moving beyond individual project delivery to improving the way an entire portfolio is monitored.</div></div></article></section><section aria-labelledby="chapter-title-4" class="story chapter" id="chapter-4"><div class="story-meta"><span>2025–Present</span><span class="story-tag">Chapter 04</span></div><h3 id="chapter-title-4">Leading projects and operations</h3><article aria-labelledby="story-title-9" class="year-story" id="story-9"><div class="year-label">2025–Present</div><div class="year-content"><div class="story-meta"><span class="story-tag">Project Leader</span></div><h4 id="story-title-9">A broader scope of responsibility</h4><p>Moving to <strong>Diehl Controls</strong> as a Project Leader marked a significant step in my career. I took on greater responsibility for decisions affecting customers, financial performance, engineering, and daily manufacturing operations.</p><p>Today, I manage approximately <strong>22 sustaining projects for six international customers and three R&amp;D projects</strong> at different stages, from quotation and development to implementation. My scope also includes global optimization initiatives and two subassembly transfers to external suppliers. Some projects involve over 100 product variants, with annual production volumes in the hundreds of thousands of units.</p><p>My responsibilities include project schedules and budgets, BOM cost and margin analysis, overheads, demand forecasts, contractual requirements, and commercial Change Requests, including approximately 45 quotations for technical, operational and product scope changes. I coordinate teams of ten specialists across different functions and work directly with customers on negotiations, priorities, and escalations. I also support product lifecycle changes and operational improvements, balancing quality, profitability, and production continuity.</p><p>At this stage, I have also received a professional reference letter documenting my experience and competencies.</p><div class="reference-card"><div class="reference-copy"><strong>Professional reference letter</strong><p class="reference-status">Reference letter available on request.</p></div></div><div class="story-takeaway"><strong>Key takeaway:</strong> Growing from engineering project coordination into broader business and operational ownership.</div></div></article></section><section aria-labelledby="chapter-title-5" class="story chapter" id="chapter-5"><div class="story-meta"><span>Future</span><span class="story-tag">Chapter ?</span></div><h3 id="chapter-title-5">The next chapter: growing beyond my current experience</h3><article aria-labelledby="story-title-10" class="year-story" id="story-10"><div class="year-label">Future</div><div class="year-content"><div class="story-meta"><span class="story-tag">Open to new opportunities</span></div><h4 id="story-title-10">A direction, not a fixed destination</h4><p>I would like to build on my experience in engineering, project management and manufacturing by taking on more complex projects and broader responsibilities. I am particularly interested in roles that combine technical understanding, business decisions, team leadership and analytical thinking.</p><p>I see my next professional chapter as three complementary directions for development, rather than a fixed plan or a set of deadlines.</p><div class="future-phases"><div class="future-phase"><b>01 · Deepen</b><h5>Projects and engineering</h5><p>Expand my involvement in product development, NPI and technical decision making while staying close to engineering and manufacturing teams.</p></div><div class="future-phase"><b>02 · Broaden</b><h5>Portfolio and leadership</h5><p>Take responsibility for a broader project portfolio, coordinate larger teams and explore opportunities to lead and develop a team directly.</p></div><div class="future-phase"><b>03 · Influence</b><h5>Strategy and business value</h5><p>Contribute to strategic financial decisions, operational improvements and digital solutions that support better decisions across the organization.</p></div></div><p>I genuinely enjoy using data, technology and collaboration to solve problems. I would like to keep these elements at the heart of my future work, whatever form the next opportunity takes.</p><div class="story-takeaway"><strong>Key takeaway:</strong> Experience is a starting point, not a ceiling. I know the direction I want to grow in, but I remain open to new opportunities, unexpected challenges, and different career paths.</div><div class="actions"><a class="btn primary" href="mailto:franekrzy03@gmail.com">Let’s connect</a></div></div></article></section><div class="story-nav" hidden=""><button id="prev-story" type="button">← Previous chapter</button><span aria-live="polite" class="story-counter" id="story-counter">1 / 6</span><button id="next-story" type="button">Next chapter →</button></div></div></div>
+<p style="font-size:.82rem;color:var(--muted);margin:12px 3px 0">Milestones represent key stages of my journey. Some periods overlap as education, technical experience, and project responsibilities developed in parallel.</p>
+</section>
+</section></main>
+<footer class="footer">
+<div class="wrap">© 2026 Franciszek Rząd · Professional Portfolio</div>
+</footer>
+</div>
+
+<script>
+// ZMIANA HASŁA / CHANGE PASSWORD: edit the value below.
+// This is a client-side entry screen, not secure authentication.
+const PORTFOLIO_PASSWORD = "2026";
+(() => {
+ const gate = document.getElementById('access-screen');
+ const portfolio = document.getElementById('portfolio-content');
+ const form = document.getElementById('access-form');
+ const input = document.getElementById('access-password');
+ const error = document.getElementById('access-error');
+ form.addEventListener('submit', event => {
+   event.preventDefault();
+   if (input.value !== PORTFOLIO_PASSWORD) {
+     input.setAttribute('aria-invalid','true');
+     error.textContent = 'Incorrect password. Please try again.';
+     input.focus(); input.select(); return;
+   }
+   input.value = '';
+   input.removeAttribute('aria-invalid');
+   error.textContent = '';
+   gate.hidden = true;
+   portfolio.hidden = false;
+   portfolio.removeAttribute('inert');
+   const title = document.getElementById('about-title');
+   title.setAttribute('tabindex','-1'); title.focus({preventScroll:true});
+   window.scrollTo(0,0);
+ });
+ input.addEventListener('input', () => { input.removeAttribute('aria-invalid'); error.textContent = ''; });
+})();
+</script>
+
+<script>
+
+// Qualitative levels: 0 not evidenced, 1 foundation, 2 application,
+// 3 ownership, 4 wider organizational scope. Reviewable illustrative self-assessment.
+const radarAxes = [
+ {name:'Project & Portfolio Management', short:'Projects', label:['Project &','Portfolio']},
+ {name:'Financial Management', short:'Finance', label:['Financial','Management']},
+ {name:'Engineering', short:'Engineering', label:['Engineering']},
+ {name:'Manufacturing & Operations', short:'Operations', label:['Manufacturing','& Operations']},
+ {name:'Leadership & Communication', short:'Leadership', label:['Leadership &','Communication']},
+ {name:'Digitalization & Analytics', short:'Digitalization', label:['Digitalization','& Analytics']}
+];
+const radarStages = [
+ {date:'Before 2013',name:'Beginnings',levels:[0,0,0,0,0,0],evidence:['Career exploration and creative interests.','No professional financial experience documented yet.','Four years of drawing; considering architecture.','No industrial experience documented yet.','No professional team responsibility documented yet.','No professional digitalization experience documented yet.']},
+ {date:'2013–2018',name:'Foundations',levels:[1,0,2,2,1,2],evidence:['Management and Production Engineering studies.','No project financial responsibility documented at this stage.','Engineering degree and production monitoring thesis.','Two industrial internships at COM40.','Academic foundations in management and organizations.','MES-inspired production monitoring application and Excel reporting.']},
+ {date:'2019–2021',name:'Technical growth',levels:[1,0,2,2,1,2],evidence:['Management and engineering foundations continued.','No project financial responsibility documented at this stage.','Practical engineering foundations developed through my master’s thesis, technical documentation and production fixtures, with limited responsibility for technical decisions.','Practical experience at Danfoss and Collins Aerospace.','Continued learning through engineering teams.','VBA applications and digital tools supporting operations.']},
+ {date:'2021–2025',name:'Collins Aerospace',levels:[3,3,3,2,3,4],evidence:['R&D project coordination, schedules, milestones and risks.','Project cost estimates, resource planning and EVM budget control.','Developed engineering expertise alongside project management through qualification testing, gearbox endurance tests, technical reports and participation in engineering discussions.','Primarily focused on R&D and product development, with limited direct involvement in manufacturing and day-to-day operations.','Deputy CORE Leader, cross-functional coordination and SGH studies.','EVM-based portfolio dashboard, Power Query and Power Automate.']},
+ {date:'2025 to Present',name:'Diehl Controls',levels:[4,4,3,4,4,4],evidence:['Approximately 22 sustaining projects and 3 R&D projects.','BOM costs, margins, budgets and approximately 45 change quotations.','Developing technical expertise alongside project management through active participation in engineering discussions, guiding product development and resolving technical challenges in both development and manufacturing operations.','Production continuity, global optimization and supplier transfers.','Teams of 10 specialists and 6 international customers.','Portfolio analytics and reporting experience developed at Collins.']}
+];
+const futureGoals = ["Expand my project portfolio responsibilities, with a particular interest in product development, New Product Introduction (NPI), and managing a broader range of projects or programs.", "Move beyond project budgets and contribute to strategic financial decisions through business models, scenario analysis, and opportunities for cost and profitability optimization.", "Keep developing my technical knowledge, work closely with multidisciplinary engineering teams, and contribute to key technical discussions and critical project decisions.", "Stay connected to manufacturing and operational activities, with opportunities to influence process improvements, production performance, and business continuity.", "Lead larger teams, take on greater responsibility for team development, and explore opportunities for direct people management.", "Continue developing analytical models, portfolio reporting, and automation solutions. Turning complex information into useful insights is an area that brings me genuine professional satisfaction."];
+const SVG_NS='http://www.w3.org/2000/svg';
+const radarCentre={x:260,y:197}, radarRadius=110;
+function radarPoint(axis,level){const a=-Math.PI/2+axis*Math.PI/3;return [radarCentre.x+Math.cos(a)*radarRadius*level/4,radarCentre.y+Math.sin(a)*radarRadius*level/4];}
+function radarPolygon(values){return values.map((v,i)=>radarPoint(i,v).map(x=>x.toFixed(2)).join(',')).join(' ');}
+function svgNode(tag,attrs,parent){const node=document.createElementNS(SVG_NS,tag);Object.entries(attrs).forEach(([k,v])=>node.setAttribute(k,v));parent.appendChild(node);return node;}
+const radarGrid=document.getElementById('radar-grid'),radarLabels=document.getElementById('radar-labels'),radarPointGroup=document.getElementById('radar-points');
+for(let r=1;r<=4;r++){
+ svgNode('polygon',{points:radarPolygon(Array(6).fill(r)),fill:'none',stroke:'#d4e0ed','stroke-width':r===4?1.4:1},radarGrid);
+ const t=svgNode('text',{x:radarCentre.x+7,y:radarCentre.y-radarRadius*r/4+12,class:'radar-tick'},radarLabels);t.textContent=r;
+}
+// The outer contour is symbolic, not a fifth numerical level.
+svgNode('polygon',{points:radarPolygon(Array(6).fill(5.1)),fill:'none',stroke:'#9db6d2','stroke-width':1.2,'stroke-dasharray':'3 5'},radarGrid);
+const openTick=svgNode('text',{x:radarCentre.x+8,y:radarCentre.y-radarRadius*5.1/4+10,class:'radar-tick','font-weight':'750'},radarLabels);openTick.textContent='?';
+const labelPositions=[[260,34,'middle'],[386,112,'start'],[386,275,'start'],[260,350,'middle'],[134,275,'end'],[134,112,'end']];
+radarAxes.forEach((axis,i)=>{
+ const [x,y]=radarPoint(i,5.1);svgNode('line',{x1:radarCentre.x,y1:radarCentre.y,x2:x,y2:y,stroke:'#d4e0ed','stroke-width':1},radarGrid);
+ const [lx,ly,anchor]=labelPositions[i];const t=svgNode('text',{x:lx,y:ly,'text-anchor':anchor,class:'radar-axis-label'},radarLabels);
+ axis.label.forEach((line,j)=>{const sp=svgNode('tspan',{x:lx,dy:j===0?0:16},t);sp.textContent=line;});
+ svgNode('circle',{cx:radarCentre.x,cy:radarCentre.y,r:4,fill:'#245ba1',stroke:'#fff','stroke-width':1.5},radarPointGroup);
+});
+const radarNow=document.getElementById('radar-current'), radarPrevious=document.getElementById('radar-previous');
+let radarDisplayed=radarStages[4].levels.slice(),radarAnimation=0;
+function drawRadar(vals){radarNow.setAttribute('points',radarPolygon(vals));[...radarPointGroup.children].forEach((el,i)=>{const [x,y]=radarPoint(i,vals[i]);el.setAttribute('cx',x);el.setAttribute('cy',y);el.style.display=vals[i]===0?'none':'';});}
+function animateRadar(target){cancelAnimationFrame(radarAnimation);const start=radarDisplayed.slice();if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){radarDisplayed=target.slice();drawRadar(target);return;}const t0=performance.now();function frame(t){let p=Math.min(1,(t-t0)/360);p=1-Math.pow(1-p,3);radarDisplayed=target.map((v,i)=>start[i]+(v-start[i])*p);drawRadar(radarDisplayed);if(p<1)radarAnimation=requestAnimationFrame(frame);}radarAnimation=requestAnimationFrame(frame);}
+const levelNames=['Not yet evidenced','Foundation','Application','Ownership','Broader scope'];
+function renderMatrix(selected){
+ const table=document.getElementById('radar-matrix');table.querySelectorAll('thead,tbody').forEach(el=>el.remove());
+ const head=document.createElement('thead'), hr=document.createElement('tr');const first=document.createElement('th');first.scope='col';first.textContent='Experience area';hr.appendChild(first);
+ const dates=['Pre-2013','2013–18','2019–21','2021–25','Present','Future'];
+ for(let i=0;i<6;i++){const th=document.createElement('th');th.scope='col';th.classList.toggle('selected',i===selected);th.innerHTML=(i===5?'?':'0'+i)+'<br><small>'+dates[i]+'</small>';hr.appendChild(th);}head.appendChild(hr);table.appendChild(head);
+ const body=document.createElement('tbody');radarAxes.forEach((axis,j)=>{const tr=document.createElement('tr');const th=document.createElement('th');th.scope='row';th.textContent=axis.short;tr.appendChild(th);
+ for(let i=0;i<6;i++){const td=document.createElement('td'),b=document.createElement('button');const future=i===5,stage=radarStages[i],level=future?null:stage.levels[j];b.type='button';b.className='matrix-cell level-'+(future?'future':level)+(i===selected?' selected':'');b.textContent=future?'?':level;b.setAttribute('aria-label',future?'Future, '+axis.name+': open development goal. Select chapter.':stage.name+', '+axis.name+': '+'level '+level+', '+levelNames[level]+'. Select chapter.');b.title=future?futureGoals[j]:stage.evidence[j];b.addEventListener('click',()=>selectChapter(i));td.appendChild(b);tr.appendChild(td);}body.appendChild(tr);});table.appendChild(body);
+}
+function renderEvidence(container,stage,future){
+ container.replaceChildren();
+ radarAxes.forEach((axis,j)=>{const item=document.createElement('div');item.className='radar-item';const heading=document.createElement('div');heading.className='radar-item-heading';const name=document.createElement('strong');name.textContent=axis.name;const level=document.createElement('span');level.className='radar-level';level.setAttribute('aria-label',future?'Future development is open':levelNames[stage.levels[j]]+', experience level '+stage.levels[j]);
+ if(!future){level.textContent='Level '+stage.levels[j];}
+ else{level.textContent='?';level.classList.add('open-level');}
+ heading.append(name,level);const p=document.createElement('p');p.textContent=(future?'Current: ':'')+stage.evidence[j];item.append(heading,p);
+ if(future){const goal=document.createElement('p');goal.className='future-direction';const label=document.createElement('strong');label.textContent='Next: ';goal.append(label,document.createTextNode(futureGoals[j]));item.appendChild(goal);}container.appendChild(item);});
+}
+function updateExperience(i){
+ const future=i===5,idx=future?4:i,stage=radarStages[idx];
+ const status=document.getElementById('radar-stage');status.replaceChildren();const a=document.createElement('span'),b=document.createElement('span');a.textContent=future?'Chapter ? · Future':'Chapter 0'+idx;b.textContent=future?'Current experience · Open directions for growth':stage.date+' · '+stage.name;status.append(a,b);
+ document.getElementById('radar-svg-desc').textContent=future?'The dashed outline shows the latest demonstrated experience, with no forecast for future levels.':stage.name+': '+radarAxes.map((x,j)=>x.name+' level '+stage.levels[j]).join('; ')+'. Qualitative experience model.';
+ const compare=idx>0&&!future;radarPrevious.style.display=compare||future?'':'none';document.getElementById('previous-legend').hidden=!compare;
+ if(compare||future)radarPrevious.setAttribute('points',radarPolygon(radarStages[future?4:idx-1].levels));
+ radarNow.style.display=future?'none':'';radarPointGroup.style.display=future?'none':'';document.getElementById('future-question').style.display=future?'':'none';
+ document.getElementById('current-legend-label').textContent=future?'Current profile · future unknown':'Selected stage';document.getElementById('current-swatch').classList.toggle('previous',future);
+ animateRadar(stage.levels);
+ renderEvidence(document.getElementById('radar-evidence'),stage,future);
+ const matrixGoals=document.getElementById('matrix-future-goals');matrixGoals.hidden=!future;if(future)renderEvidence(matrixGoals,stage,true);else matrixGoals.replaceChildren();
+ renderMatrix(i);
+}
+function setRadarView(matrix){document.getElementById('radar-view').hidden=matrix;document.getElementById('matrix-view').hidden=!matrix;document.getElementById('show-radar').setAttribute('aria-pressed',String(!matrix));document.getElementById('show-matrix').setAttribute('aria-pressed',String(matrix));}
+document.getElementById('show-radar').addEventListener('click',()=>setRadarView(false));document.getElementById('show-matrix').addEventListener('click',()=>setRadarView(true));
+drawRadar(radarDisplayed);
+
+const milestones = [...document.querySelectorAll('.milestone')];
+const chapters = [...document.querySelectorAll('.chapter')];
+const prev = document.getElementById('prev-story'), next = document.getElementById('next-story');
+let active = 0;
+function selectChapter(i){
+ if(i<0||i>=chapters.length)return;
+ active=i;
+ milestones.forEach((m,j)=>m.setAttribute('aria-pressed',String(i===j)));
+ chapters.forEach((p,j)=>p.hidden=i!==j);
+ prev.disabled=i===0; next.disabled=i===chapters.length-1;
+ document.getElementById('story-counter').textContent=(i+1)+' / '+chapters.length;
+ updateExperience(i);
+}
+milestones.forEach((m,i)=>m.addEventListener('click',()=>selectChapter(i)));
+prev.addEventListener('click',()=>selectChapter(active-1));
+next.addEventListener('click',()=>selectChapter(active+1));
+document.querySelector('.story-nav').hidden=false;
+selectChapter(4);
+</script>
+<script>
+// Resolve common image file extensions without requiring a filename change.
+for (const img of document.querySelectorAll('img[data-photo-base]')) {
+ const formats = [...new Set([img.getAttribute('src').split('.').pop(), 'jpg','JPG','jpeg','JPEG','png','PNG','webp','WEBP',''])];
+ let index = 0;
+ const figure = img.closest('.story-photo');
+ const layout = img.closest('.story-with-photo');
+ const fallback = layout?.querySelector('[data-reference-fallback]');
+ const retry = () => {
+   index++;
+   if (index < formats.length) {
+     img.src = './' + img.dataset.photoBase + (formats[index] ? '.' + formats[index] : '');
+   } else {
+     figure.hidden = true;
+     if (layout && ![...layout.querySelectorAll('.story-photo')].some(photo => !photo.hidden)) {
+       layout.classList.add('no-photo');
+       const stack = layout.querySelector('.story-photo-stack');
+       if (stack) stack.hidden = true;
+       if (fallback) fallback.hidden = false;
+       if (layout.classList.contains('collins-schedule-layout') || layout.classList.contains('evms-illustration')) layout.hidden = true;
+     }
+   }
+ };
+ img.addEventListener('error', retry);
+ if (img.complete && !img.naturalWidth) retry();
+}
+</script></body>
+</html>
